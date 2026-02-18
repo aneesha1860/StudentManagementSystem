@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance (Admin) - Student Management System</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="student_images/logo.png" alt="icon">
+            <p>EduLink</p>
+        </a>
+
+        <nav class="nav-bar">
+            <a href="admin_dashboard.html">Dashboard</a>
+            <a href="admin_teachers.html">Teachers</a>
+            <a href="admin_students.html">Students</a>
+            <a href="" class="active">Attendance</a>
+            <a href="exam&result.html">Exam & Result</a>
+            <a href="admin_fees.html">Fees</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="attendance-section1">
+             <h2>Attendance Management</h2>
+             <div class="form-group">
+                <label>Class</label>
+                <input type="text" placeholder="Select Class"/>
+             </div>
+
+             <div class="form-group">
+                <label>Date</label>
+                <input type="text" placeholder="Select Date"/>
+             </div>
+        </section>
+
+        <section class="marks-section">
+
+            <div class="table-container">
+                <table class="teacher-table">
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Roll Number</th>
+                            <th>Attendance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="color: #0D141C;">Liam Harper</td>
+                            <td>101</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Olivia Bennett</td>
+                            <td>102</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Noah Carter</td>
+                            <td>103</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Emma Hayes</td>
+                            <td>104</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Jackson Reed</td>
+                            <td>105</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Ava Morgan</td>
+                            <td>106</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Aiden Foster</td>
+                            <td>107</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Chloe Parker</td>
+                            <td>108</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Lucas Wright</td>
+                            <td>109</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+
+                        <tr>
+                            <td style="color: #0D141C;">Sophia Evans</td>
+                            <td>110</td>
+                            <td><input type="checkbox"/></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="save-wrapper">
+            <button class="save-btn">Save Attendance</button>
+        </div>
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-section footer1">
+            <a href="">About Us</a>
+            <a href="">Contact</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Service</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 EduLink. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

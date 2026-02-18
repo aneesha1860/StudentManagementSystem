@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - Student Management System</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="student_images/logo.png" alt="icon">
+            <p>EduLink</p>
+        </a>
+
+        <nav class="nav-bar">
+            <a href="" class="active">Dashboard</a>
+            <a href="teacher_attendance.html">Attendance</a>
+            <a href="teacher_marks.html">Marks</a>
+            <a href="my_classes.html">Classes</a>
+            <a href="teacher_report.html">Report</a>
+            <a href="teacher_profile.html">Profile</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="dashboard-section">
+            <div class="dashboard-content">
+                <h1 class="dashboard-title">Teacher Dashboard</h1>
+                <p class="welcome">Manage your classes, attendance, and student marks efficiently.</p>
+            </div>
+        </div>
+
+        <section class="quick-section">
+            <h2>Quick Actions</h2>
+            <div class="quick-container">
+                <div class="quick-card  active">Mark Attendance</div>
+                <div class="quick-card">Enter Marks</div>
+            </div>
+        </section>
+
+        <section class="class-section">
+            <h2>My Classes</h2>
+            <div class="class-container">
+                <div class="class-card">
+                    <img src="student_images/class1.jpg" alt="">
+                    <p class="grade">Class 10A</p>
+                    <h3 class="subject">Mathematics</h3>
+                    <p class="lecture-name">Mrs. Emily Carter</p>
+                </div>
+
+                <div class="class-card">
+                    <img src="student_images/class2.jpg" alt="">
+                    <p class="grade">Class 11B</p>
+                    <h3 class="subject">Physics</h3>
+                    <p class="lecture-name">Mr . David Lee</p>
+                </div>
+
+                <div class="class-card">
+                    <img src="student_images/class3.jpg" alt="">
+                    <p class="grade">Class 12C</p>
+                    <h3 class="subject">Chemistry</h3>
+                    <p class="lecture-name">Mr . Sarah Jones</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="class-section">
+            <h2>Student performance</h2>
+            <div class="performance-container">
+                <img src="student_images/perform.jpg" alt="">
+                <div class="performance">
+                    <h3>View Student Performance</h3>
+                    <p>Analyze individual student progress and identify areas for improvement.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="class-section">
+            <h2>Reports</h2>
+            <div class="performance-container">
+                <img src="student_images/reports.jpg" alt="">
+                <div class="performance">
+                    <h3>Download Class Reports</h3>
+                    <p>Generate and download detailed reports for each class, including attendance and marks.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-section footer1">
+            <a href="">About Us</a>
+            <a href="">Contact</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Service</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 EduLink. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Student Management System</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="student_images/logo.png" alt="icon">
+            <p>EduLink</p>
+        </a>
+
+        <nav class="nav-bar">
+            <a href="" class="active">Dashboard</a>
+            <a href="student_attendance.html">Attendance</a>
+            <a href="student_result.html">Result</a>
+            <a href="student_fees.html">Fees</a>
+            <a href="student_profile.html">Profile</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="dashboard-section">
+            <div class="dashboard-content">
+                <h1 class="dashboard-title">Student Dashboard</h1>
+                <p class="welcome">Welcome back, Sarah! Here's a summary of your academic progress.</p>
+            </div>
+        </div>
+
+        <section class="cards">
+            <div class="card">
+                <span>Attendance</span>
+                <h3>92%</h3>
+                <p style="color: #088738;">+2%</p>
+            </div>
+
+            <div class="card">
+                <span>Overall Grade</span>
+                <h3>A</h3>
+                <p style="color: #E83808;">-1%</p>
+            </div>
+
+            <div class="card">
+                <span>Fees Due</span>
+                <h3>$0</h3>
+                <p style="color: #4D7399;">0%</p>
+            </div>
+        </section>
+
+        <section class="quick-section">
+            <h2>Quick Actions</h2>
+            <div class="quick-container">
+                <div class="quick-card  active">View Attendance</div>
+                <div class="quick-card">View Results</div>
+            </div>
+        </section>
+
+        <section class="reports-section">
+            <h2>Academic Overview</h2>
+            <a href="student_attendance.html" class="report-container">
+                <div class="report-content">
+                    <p>Attendance</p>
+                    <h3>Attendance Percentage</h3>
+                    <p>Your attendance rate is currently at 92%. Keep up the good work!</p>
+                </div>
+                <img src="student_images/student1.jpg" alt="">
+            </a>
+
+            <a href="student_result.html" class="report-container">
+                <div class="report-content">
+                    <p>Grades</p>
+                    <h3>Exam Results and Grades</h3>
+                    <p>Check your latest exam results and grades for all your courses.</p>
+                </div>
+                <img src="student_images/student2.jpg" alt="">
+            </a>
+
+            <a href="student_fees.html" class="report-container">
+                <div class="report-content">
+                    <p>Fees</p>
+                    <h3>Fee Payment Status</h3>
+                    <p>Your fee payment status is up to date. No outstanding fees.</p>
+                </div>
+                <img src="student_images/student3.jpg" alt="">
+            </a>
+
+            <a href="student_result.html" class="report-container">
+                <div class="report-content">
+                    <p>Report Card</p>
+                    <h3>Download Report Card</h3>
+                    <p>Download your latest report card for a detailed overview of your academic performance.</p>
+                </div>
+                <img src="student_images/student4.jpg" alt="">
+            </a>
+        </section>
+
+        <section class="reports-section">
+            <h2>Profile Management</h2>
+            <a href="student_profile.html" class="report-container">
+                <div class="report-content">
+                    <h3>Update Personal Profile</h3>
+                    <p>Keep your personal information current by updating your profile.</p>
+                </div>
+                <img src="student_images/student5.jpg" alt="">
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-section footer1">
+            <a href="">About Us</a>
+            <a href="">Contact</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Service</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 EduLink. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

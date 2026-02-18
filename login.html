@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Management System</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <div class="logo">
+            <img src="student_images/logo.png" alt="icon">
+            <p>EduLink</p>
+        </div>
+
+        <nav class="nav-bar">
+            <a href="home.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+            <a href="" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-section">
+            <a href="home.html" class="logo1">
+                <img src="student_images/logo.png" alt="icon">
+                <p>EduLink</p>
+            </a>
+
+            <h2 class="login-title">Welcome to EduLink</h2>
+        </section>
+
+        <div class="form-card">            
+            <form class="login-form" id="loginForm">
+                <div class="form-group1">
+                    <label for="name">Enter Your Email</label>
+                    <input type="email" id="userId" placeholder="Email" required>
+                </div>
+
+                <div class="form-group1">
+                    <label for="password">Enter Your Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <div class="form-group1">
+                    <label for="role">Your Role</label>
+                    <select id="role" required>
+                        <option value="" selected disabled>Role</option>
+                        <option value="admin">Admin</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="student">Student</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-section footer1">
+            <a href="">About Us</a>
+            <a href="">Contact</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Service</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 EduLink. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            let email = document.getElementById("userId").value.trim();
+            let password = document.getElementById("password").value.trim();
+            let role = document.getElementById("role").value;
+
+            if (email === "" || password === "" || role === "") {
+                alert("Please fill in all fields.");
+                return;
+            }
+
+            if (role === "admin") {
+                window.location.href = "admin_dashboard.html";
+            } 
+            else if (role === "teacher") {
+                window.location.href = "teacher_dashboard.html";
+            } 
+            else if (role === "student") {
+                window.location.href = "student_dashboard.html";
+            }
+        });
+    </script>
+
+</body>
+</html>

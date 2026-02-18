@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile (Teacher) - Student Management System</title>
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="student_images/logo.png" alt="icon">
+            <p>EduLink</p>
+        </a>
+
+        <nav class="nav-bar">
+            <a href="teacher_dashboard.html">Dashboard</a>
+            <a href="teacher_attendance.html">Attendance</a>
+            <a href="teacher_marks.html">Marks</a>
+            <a href="my_classes.html">Classes</a>
+            <a href="teacher_report.html">Report</a>
+            <a href="" class="active">Profile</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-container">
+            <h1>My Profile</h1>
+
+            <section>
+                <h3>Name & Employee ID</h3>
+                <div class="grid-2">
+                    <div class="field">
+                        <label>Name</label>
+                        <input type="text" />
+                    </div>
+                    <div class="field">
+                        <label>Employee ID</label>
+                        <input type="text" />
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Assigned classes & subjects</h3>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label>Class</label>
+                        <input type="text" />
+                    </div>
+                    <div class="field">
+                        <label>Subject</label>
+                        <input type="text" />
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label>Class</label>
+                        <input type="text" />
+                    </div>
+                    <div class="field">
+                        <label>Subject</label>
+                        <input type="text" />
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Contact details</h3>
+                <div class="grid-2">
+                    <div class="field">
+                        <label>Email</label>
+                        <input type="email" />
+                    </div>
+                    <div class="field">
+                        <label>Phone</label>
+                        <input type="tel" />
+                    </div>
+                </div>
+            </section>
+
+            <div class="btn-group">
+                <a href="" class="btn primary">Edit Profile</a>
+                <a href="" class="btn secondary">Change Password</a>
+                <a href="home.html" class="btn primary"><i class="fa-solid fa-arrow-right-from-bracket"></i>Logout</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-container">
+        <div class="footer-section footer1">
+            <a href="">About Us</a>
+            <a href="">Contact</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms of Service</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 EduLink. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
